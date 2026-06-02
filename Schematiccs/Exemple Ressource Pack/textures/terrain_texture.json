@@ -1,0 +1,14 @@
+{
+  "num_mip_levels": 4,
+  "padding": 8,
+  "resource_pack_name": "Paladium",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "exemple_block": {
+      "textures": "textures/blocks/exemple_block"
+    },
+    "exemple_block_geo": {
+      "textures": "textures/blocks/exemple_block_geo"
+    }
+  }
+}

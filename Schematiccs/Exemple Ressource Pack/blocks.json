@@ -1,0 +1,107 @@
+{
+	"format_version": "1.21.40",
+	"paladium:kiwano_crops": {
+		"sound": "grass",
+		"textures": "kiwano_crops_0"
+	},
+	"paladium:orangeblue_crops": {
+		"sound": "grass",
+		"textures": "orangeblue_crops_0"
+	},
+	"paladium:eggplant_crops": {
+		"sound": "grass",
+		"textures": "eggplant_crops_0"
+	},
+	"paladium:chervil_crops": {
+		"sound": "grass",
+		"textures": "chervil_crops_0"
+	},
+	"paladium:fertilized_dirt": {
+		"sound": "grass",
+		"textures": "fertilized_dirt"
+	},
+	"paladium:deepslate_findium_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_findium_ore"
+	},
+	"paladium:deepslate_paladium_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_paladium_ore"
+	},
+	"paladium:xp_ore": {
+		"sound": "stone",
+		"textures": "xp_ore_0"
+	},
+	"paladium:cave_block": {
+		"sound": "glass",
+		"textures": "cave_block"
+	},
+	"paladium:nugget_paladium_ore": {
+		"sound": "stone",
+		"textures": "nugget_paladium_ore"
+	},
+	"paladium:nugget_titanium_ore": {
+		"sound": "stone",
+		"textures": "nugget_titanium_ore"
+	},
+	"paladium:nugget_amethyst_ore": {
+		"sound": "stone",
+		"textures": "nugget_amethyst_ore"
+	},
+	"paladium:nugget_green_paladium_ore": {
+		"sound": "stone",
+		"textures": "nugget_green_paladium_ore"
+	},
+	"paladium:amethyst_ore": {
+		"sound": "stone",
+		"textures": "amethyst_ore"
+	},
+	"paladium:deepslate_amethyst_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_amethyst_ore"
+	},
+	"paladium:deepslate_nugget_paladium_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_nugget_paladium_ore"
+	},
+	"paladium:deepslate_nugget_titanium_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_nugget_titanium_ore"
+	},
+	"paladium:deepslate_nugget_amethyst_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_nugget_amethyst_ore"
+	},
+	"paladium:random_ore": {
+		"sound": "stone",
+		"textures": "random_ore"
+	},
+	"paladium:deepslate_random_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_random_ore"
+	},
+	"paladium:deepslate_xp_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_xp_ore_0"
+	},
+	"paladium:deepslate_nugget_green_paladium_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_nugget_green_paladium_ore"
+	},
+	"paladium:deepslate_green_paladium_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_green_paladium_ore"
+	},
+	"paladium:deepslate_titanium_ore": {
+		"sound": "deepslate",
+		"textures": "deepslate_titanium_ore"
+	},
+	"paladium:deepslate_instable_ore": {
+		"sound" : "sculk_sensor",
+		"textures": "deepslate_instable_ore"
+	},
+	"paladium:instable_ore": {
+		"sound" : "sculk_sensor",
+		"textures": "instable_ore"
+	}
+}

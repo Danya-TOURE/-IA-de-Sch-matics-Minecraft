@@ -1,0 +1,6 @@
+pack.name=Paladium
+pack.description=
+
+
+tile.paladium:exemple_block_geo.name=Exemple Geo
+tile.paladium:exemple_block.name=Exemple

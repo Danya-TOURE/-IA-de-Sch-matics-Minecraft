@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "paladium:exemple_block"
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "materials": {
+          "*": {
+            "texture": "exemple_block",
+            "render_method": "blend"
+          }
+        }
+      },
+      "paladium:exemple_block": {}
+    }
+  }
+}

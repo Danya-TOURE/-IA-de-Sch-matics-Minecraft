@@ -1,0 +1,59 @@
+{
+  "format_version": "1.0.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "paladium:exemple_block_geo",
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:block_face"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "geometry.spike"
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          3,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          3,
+          16
+        ]
+      },
+      "minecraft:material_instances": {
+        "materials": {
+          "*": {
+            "texture": "exemple_block_geo",
+            "render_method": "alpha_test",
+            "ambient_occlusion": false,
+            "face_dimming": true
+          }
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "hardness": 5,
+        "tool_type": 3,
+        "tool_tier": 4
+      }
+    }
+  }
+}
