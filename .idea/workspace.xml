@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="042a1bce-c70c-4819-b1b0-e3a0aab1e205" name="Changes" comment="premier commit">
+      <change beforePath="$PROJECT_DIR$/Schematiccs/ARBRE1PAQ.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/ARBRE2PAQ.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/AXIOM_arbre1.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/AXIOM_arbre2.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/AXIOM_arbre3.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/AXIOM_arbre4.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/AXIOM_arbre5.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/AXIOM_arbre6.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/ArbreConquest.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/ArbreEmpChinoisCyan (1).schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/ArbreEmpChinoisCyan.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/ArbreSaul.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Arbrebouleau.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Arbrechene.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Arbrenoelmocha.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Behavior/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Behavior/blocks/exemple_block.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Behavior/blocks/exemple_block_geo.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Behavior/manifest.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Behavior/pack_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/blocks.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/manifest.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/models/blocks/spike.geo.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/pack_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/texts/en_US.lang" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/texts/fr_FR.lang" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/texts/languages.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/textures/blocks/exemple_block.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/textures/blocks/exemple_block_geo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Exemple Ressource Pack/textures/terrain_texture.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Grande Maison Nain.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Jade_tower.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/MaisonDeBeauf4.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/MaisonDeBeauf5.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/MaisonDeBeauf6.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/MaisonDeBeauf7.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/MaisonDeBeauf8.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/MaisonMedieval1.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/MaisonMedieval2.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/MaisonRP.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Maison_jap.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Maisontest2.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Villebrique.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/Villeronde.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/arbre3.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/arbres_rp.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/arbres_rp_converted.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/blue_maisonspawn.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/blue_spawn2021.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/cyan_maison.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/cyan_maprp10.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/cyan_papouasie.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/dalleux476_arbre.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/desktop.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/dragonstatue.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/edora_arbres.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/kal1.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/kal2.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/lime_pk_middle_close.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/lime_pvpIslande1.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/lime_r6_banque.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/lime_r6_maison.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/maisonaltai.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/maisonbelize.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/maisondonjon.schem" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/maisongiou2.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/maisonhanter.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/manoirLUCAS.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/mavalalelearbre2.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/mavalalelearbre3.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/mavalalelearbre4.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/mavalalelearbre5.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/spawn_lune.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/spawn_mars.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/terre_ng.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/train.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/tree.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/usine2.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/villemod.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/warplune.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/wz_bateau_black.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/wz_petrol_black.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/yellow_maisoncolo.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/yellow_spawn10.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Schematiccs/yellow_spawn12.schematic" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/~$dataset_features.xlsx" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="JavaScript File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Danya-TOURE&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Danya-TOURE/-IA-de-Sch-matics-Minecraft.git&quot;,
+    &quot;accountId&quot;: &quot;e28fb0bd-50bd-4113-a169-4ae3a62d0153&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Cu7DIPidMKhzvlzb4XbWC5Cu1G" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\hawad\PycharmProjects\-IA-de-Sch-matics-Minecraft\Data" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b63d5a1f7c97-b61e75351b1f-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.22158.340" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="042a1bce-c70c-4819-b1b0-e3a0aab1e205" name="Changes" comment="" />
+      <created>1777223480151</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777223480151</updated>
+    </task>
+    <task id="LOCAL-00001" summary="premier commit">
+      <option name="closed" value="true" />
+      <created>1777728769014</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1777728769015</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="premier commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="premier commit" />
+  </component>
+</project>

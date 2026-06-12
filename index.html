@@ -75,7 +75,7 @@
 <div class="container">
     <h1>Analyseur de Schématics</h1>
     <p>Uploadez votre structure Minecraft pour savoir si c'est une maison !</p>
-    
+
     <div class="file-upload">
         <label class="custom-file-upload">
             <input type="file" id="schematicFile" accept=".schematic, .schem" />
@@ -85,10 +85,11 @@
 
     <button onclick="analyzeSchematic()">Analyser la structure</button>
 
-    <div id="result">
-        <h2 id="verdictTitle"></h2>
-        <p>Indice de confiance : <span id="confidenceValue"></span>%</p>
-    </div>
+   <div id="result">
+       <h2 id="verdictTitle"></h2>
+       <p>Indice de confiance : <span id="confidenceValue"></span>%
+       </p> <p>Note de la maison : <span id="noteValue"></span>/10</p>
+   </div>
 </div>
 
 <script>
@@ -100,6 +101,7 @@
 
     // Fonction d'envoi au backend
     async function analyzeSchematic() {
+        const noteValue = document.getElementById('noteValue');
         const fileInput = document.getElementById('schematicFile');
         const resultDiv = document.getElementById('result');
         const verdictTitle = document.getElementById('verdictTitle');
@@ -113,10 +115,11 @@
         const formData = new FormData();
         formData.append("file", fileInput.files[0]);
 
+
         try {
             // Changement du texte du bouton pendant le chargement
             document.querySelector('button').textContent = "Analyse en cours...";
-            
+
             // C'est ici que l'interface appelle votre API FastAPI
             // Remplacez l'URL par celle de votre backend une fois lancé (ex: http://localhost:8000/predict)
             const response = await fetch("http://localhost:8000/predict", {
@@ -127,10 +130,12 @@
             if (!response.ok) throw new Error("Erreur de communication avec le serveur");
 
             const data = await response.json(); // Le format JSON renvoyé par votre API
-            
+            console.log(data);
+
             // Affichage des résultats
             resultDiv.style.display = "block";
             confidenceValue.textContent = (data.confidence * 100).toFixed(1);
+            noteValue.textContent = data.note;
 
             if (data.is_house) {
                 verdictTitle.textContent = "C'est une Maison ! 🏠";
